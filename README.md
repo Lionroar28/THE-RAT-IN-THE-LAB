@@ -1,5 +1,5 @@
 <h1>THE RAT IN ThE LAB</h1>
-This is a game where you are a rat trying to escape from a lab where you are experimented on.
+This is a game where you are a rat trying to escape from a lab where you are experimented on.<p>
 
 The most diffucult thing for me was everything because this is the first time I made a game and also the first time I made one with godot, the most difficult thing was gravity and such because I have made a desktop pet before but now this has gravity. 
 
